@@ -4,7 +4,7 @@ plugins {
 }
 android {
     namespace = "dev.mayur.island"
-    compileSdk = 37
+    compileSdk { version = release(37) { minorApiLevel = 1 } }
     defaultConfig {
         applicationId = "dev.mayur.island"
         minSdk = 36; targetSdk = 37
